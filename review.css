@@ -1,0 +1,80 @@
+body {
+  background: #f0ebf8;
+  font-family: Arial, sans-serif;
+}
+
+/* Container */
+.review-container {
+  width: 600px;
+  margin: 40px auto;
+}
+
+/* Title */
+.title {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Box */
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #dadce0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Label */
+.box label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+/* ✅ TEXTAREA FIX */
+textarea {
+  width: 100%;
+  height: 220px;
+  padding: 12px;
+  border: 1px solid #dadce0;
+  border-radius: 5px;
+  resize: none;
+  font-size: 14px;
+  outline: none;
+
+  box-sizing: border-box; /* 🔥 IMPORTANT FIX */
+}
+
+/* Focus effect like Google Forms */
+textarea:focus {
+  border: 2px solid #673ab7;
+}
+
+/* Error */
+.error {
+  color: red;
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+/* Success */
+.success {
+  color: green;
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  background: #673ab7;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5a2ea6;
+}

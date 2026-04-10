@@ -1,0 +1,85 @@
+body {
+  background: #f0ebf8;
+  font-family: Arial, sans-serif;
+}
+
+.admin-container {
+  width: 600px;
+  margin: 40px auto;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Main boxes */
+.box {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #dadce0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Inputs */
+.box input,
+.box select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #dadce0;
+  border-radius: 5px;
+}
+
+/* Button */
+button {
+  margin-top: 15px;
+  background: #673ab7;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5a2ea6;
+}
+
+/* Question Card */
+.question-card {
+  border: 1px solid #dadce0;
+  border-radius: 6px;
+  padding: 15px;
+  margin-top: 15px;
+  background: #fafafa;
+}
+
+/* Question title */
+.q-title {
+  font-weight: bold;
+}
+
+/* Options */
+.options p {
+  margin: 5px 0;
+}
+
+/* Answer */
+.answer {
+  color: green;
+  margin-top: 10px;
+}
+
+/* Delete button */
+.delete-btn {
+  background: red;
+  margin-top: 10px;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
